@@ -1,0 +1,43 @@
+# Gradle/Maven 빌드 결과물
+/build/
+/out/
+!.mvn/wrapper/maven-wrapper.jar
+/target/
+
+# Gradle Wrapper
+/gradle/wrapper/gradle-wrapper.jar
+
+# Gradle 캐시
+.gradle/
+/build/
+
+# IntelliJ IDEA
+.idea/
+/*.iml
+/*.iws
+/out/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# VS Code
+.vscode/
+
+# Mac OS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# 로그 파일
+*.log
+
+# 환경설정
+.env
+.env.local
+.env.*.local
+
+# Spring Boot
+spring-boot-devtools.properties
+spring-boot-devtools.classpath
